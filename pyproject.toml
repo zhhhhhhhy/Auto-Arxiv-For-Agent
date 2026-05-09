@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-research-agent"
+version = "0.1.0"
+description = "An arXiv paper collection agent focused on intelligent agent research."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "autoResearchAgent" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+arxiv-agent = "arxiv_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

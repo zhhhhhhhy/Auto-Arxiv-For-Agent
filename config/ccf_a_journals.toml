@@ -1,0 +1,352 @@
+# CCF 推荐国际学术刊物目录（2022 版）A 类期刊白名单。
+# Source ids were resolved from OpenAlex Sources in May 2026.
+
+[[journals]]
+abbr = "TOCS"
+full_name = "ACM Transactions on Computer Systems"
+area = "计算机体系结构/并行与分布计算/存储系统"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tocs/"
+openalex_source_id = "https://openalex.org/S193109227"
+issn_l = "0734-2071"
+aliases = ["TOCS"]
+
+[[journals]]
+abbr = "TOS"
+full_name = "ACM Transactions on Storage"
+area = "计算机体系结构/并行与分布计算/存储系统"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tos/"
+openalex_source_id = "https://openalex.org/S158124317"
+issn_l = "1553-3077"
+aliases = ["TOS"]
+
+[[journals]]
+abbr = "TCAD"
+full_name = "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+area = "计算机体系结构/并行与分布计算/存储系统"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tcad/"
+openalex_source_id = "https://openalex.org/S100835903"
+issn_l = "0278-0070"
+aliases = ["TCAD"]
+
+[[journals]]
+abbr = "TC"
+full_name = "IEEE Transactions on Computers"
+area = "计算机体系结构/并行与分布计算/存储系统"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tc/index.html"
+openalex_source_id = "https://openalex.org/S157670870"
+issn_l = "0018-9340"
+aliases = ["TC"]
+
+[[journals]]
+abbr = "TPDS"
+full_name = "IEEE Transactions on Parallel and Distributed Systems"
+area = "计算机体系结构/并行与分布计算/存储系统"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tpds/"
+openalex_source_id = "https://openalex.org/S97130795"
+issn_l = "1045-9219"
+aliases = ["TPDS"]
+
+[[journals]]
+abbr = "TACO"
+full_name = "ACM Transactions on Architecture and Code Optimization"
+area = "计算机体系结构/并行与分布计算/存储系统"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/taco/"
+openalex_source_id = "https://openalex.org/S26056741"
+issn_l = "1544-3566"
+aliases = ["TACO"]
+
+[[journals]]
+abbr = "JSAC"
+full_name = "IEEE Journal on Selected Areas in Communications"
+area = "计算机网络"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/jsac/"
+openalex_source_id = "https://openalex.org/S90422530"
+issn_l = "0733-8716"
+aliases = ["JSAC"]
+
+[[journals]]
+abbr = "TMC"
+full_name = "IEEE Transactions on Mobile Computing"
+area = "计算机网络"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tmc/"
+openalex_source_id = "https://openalex.org/S69141925"
+issn_l = "1536-1233"
+aliases = ["TMC"]
+
+[[journals]]
+abbr = "TON"
+full_name = "IEEE/ACM Transactions on Networking"
+area = "计算机网络"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/ton/"
+openalex_source_id = "https://openalex.org/S62238642"
+issn_l = "1063-6692"
+aliases = ["TON"]
+
+[[journals]]
+abbr = "TDSC"
+full_name = "IEEE Transactions on Dependable and Secure Computing"
+area = "网络与信息安全"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tdsc/"
+openalex_source_id = "https://openalex.org/S133795288"
+issn_l = "1545-5971"
+aliases = ["TDSC"]
+
+[[journals]]
+abbr = "TIFS"
+full_name = "IEEE Transactions on Information Forensics and Security"
+area = "网络与信息安全"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tifs/"
+openalex_source_id = "https://openalex.org/S61310614"
+issn_l = "1556-6013"
+aliases = ["TIFS"]
+
+[[journals]]
+abbr = "JOC"
+full_name = "Journal of Cryptology"
+area = "网络与信息安全"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/joc/"
+openalex_source_id = "https://openalex.org/S190936789"
+issn_l = "0933-2790"
+aliases = ["Journal of Cryptology"]
+
+[[journals]]
+abbr = "TOPLAS"
+full_name = "ACM Transactions on Programming Languages and Systems"
+area = "软件工程/系统软件/程序设计语言"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/toplas/"
+openalex_source_id = "https://openalex.org/S41449414"
+issn_l = "0164-0925"
+aliases = ["TOPLAS"]
+
+[[journals]]
+abbr = "TOSEM"
+full_name = "ACM Transactions on Software Engineering and Methodology"
+area = "软件工程/系统软件/程序设计语言"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tosem/"
+openalex_source_id = "https://openalex.org/S142627899"
+issn_l = "1049-331X"
+aliases = ["TOSEM"]
+
+[[journals]]
+abbr = "TSE"
+full_name = "IEEE Transactions on Software Engineering"
+area = "软件工程/系统软件/程序设计语言"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tse/"
+openalex_source_id = "https://openalex.org/S8351582"
+issn_l = "0098-5589"
+aliases = ["TSE"]
+
+[[journals]]
+abbr = "TSC"
+full_name = "IEEE Transactions on Services Computing"
+area = "软件工程/系统软件/程序设计语言"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tsc/"
+openalex_source_id = "https://openalex.org/S204223317"
+issn_l = "1939-1374"
+aliases = ["TSC"]
+
+[[journals]]
+abbr = "TODS"
+full_name = "ACM Transactions on Database Systems"
+area = "数据库/数据挖掘/内容检索"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tods/"
+openalex_source_id = "https://openalex.org/S90119964"
+issn_l = "0362-5915"
+aliases = ["TODS"]
+
+[[journals]]
+abbr = "TOIS"
+full_name = "ACM Transactions on Information Systems"
+area = "数据库/数据挖掘/内容检索"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tois/"
+openalex_source_id = "https://openalex.org/S4394735545"
+issn_l = "1046-8188"
+aliases = ["TOIS"]
+
+[[journals]]
+abbr = "TKDE"
+full_name = "IEEE Transactions on Knowledge and Data Engineering"
+area = "数据库/数据挖掘/内容检索"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tkde/"
+openalex_source_id = "https://openalex.org/S30698027"
+issn_l = "1041-4347"
+aliases = ["TKDE"]
+
+[[journals]]
+abbr = "VLDBJ"
+full_name = "The VLDB Journal"
+area = "数据库/数据挖掘/内容检索"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/vldb/"
+openalex_source_id = "https://openalex.org/S78926909"
+issn_l = "0949-877X"
+aliases = ["VLDBJ", "VLDB Journal"]
+
+[[journals]]
+abbr = "TIT"
+full_name = "IEEE Transactions on Information Theory"
+area = "计算机科学理论"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tit/"
+openalex_source_id = "https://openalex.org/S4502562"
+issn_l = "0018-9448"
+aliases = ["TIT"]
+
+[[journals]]
+abbr = "IANDC"
+full_name = "Information and Computation"
+area = "计算机科学理论"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/iandc/"
+openalex_source_id = "https://openalex.org/S59933527"
+issn_l = "0890-5401"
+aliases = ["IANDC"]
+
+[[journals]]
+abbr = "SICOMP"
+full_name = "SIAM Journal on Computing"
+area = "计算机科学理论"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/siamcomp/"
+openalex_source_id = "https://openalex.org/S153560523"
+issn_l = "0097-5397"
+aliases = ["SICOMP"]
+
+[[journals]]
+abbr = "TOG"
+full_name = "ACM Transactions on Graphics"
+area = "计算机图形学与多媒体"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tog/"
+openalex_source_id = "https://openalex.org/S185367456"
+issn_l = "0730-0301"
+aliases = ["TOG"]
+
+[[journals]]
+abbr = "TIP"
+full_name = "IEEE Transactions on Image Processing"
+area = "计算机图形学与多媒体"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tip/"
+openalex_source_id = "https://openalex.org/S4210173141"
+issn_l = "1057-7149"
+aliases = ["TIP"]
+
+[[journals]]
+abbr = "TVCG"
+full_name = "IEEE Transactions on Visualization and Computer Graphics"
+area = "计算机图形学与多媒体"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tvcg/"
+openalex_source_id = "https://openalex.org/S84775595"
+issn_l = "1077-2626"
+aliases = ["TVCG"]
+
+[[journals]]
+abbr = "AI"
+full_name = "Artificial Intelligence"
+area = "人工智能"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/ai/"
+openalex_source_id = "https://openalex.org/S196139623"
+issn_l = "0004-3702"
+aliases = ["AI"]
+
+[[journals]]
+abbr = "TPAMI"
+full_name = "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+area = "人工智能"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/pami/"
+openalex_source_id = "https://openalex.org/S199944782"
+issn_l = "0162-8828"
+aliases = ["TPAMI", "PAMI"]
+
+[[journals]]
+abbr = "IJCV"
+full_name = "International Journal of Computer Vision"
+area = "人工智能"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/ijcv/"
+openalex_source_id = "https://openalex.org/S25538012"
+issn_l = "0920-5691"
+aliases = ["IJCV"]
+
+[[journals]]
+abbr = "JMLR"
+full_name = "Journal of Machine Learning Research"
+area = "人工智能"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/jmlr/"
+openalex_source_id = "https://openalex.org/S118988714"
+issn_l = "1532-4435"
+aliases = ["JMLR"]
+
+[[journals]]
+abbr = "TOCHI"
+full_name = "ACM Transactions on Computer-Human Interaction"
+area = "人机交互与普适计算"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/tochi/"
+openalex_source_id = "https://openalex.org/S89276529"
+issn_l = "1073-0516"
+aliases = ["TOCHI"]
+
+[[journals]]
+abbr = "IJHCS"
+full_name = "International Journal of Human-Computer Studies"
+area = "人机交互与普适计算"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/ijmms/"
+openalex_source_id = "https://openalex.org/S4210190811"
+issn_l = "1071-5819"
+aliases = ["IJHCS"]
+
+[[journals]]
+abbr = "JACM"
+full_name = "Journal of the ACM"
+area = "交叉/综合/新兴"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/jacm/"
+openalex_source_id = "https://openalex.org/S118992489"
+issn_l = "0004-5411"
+aliases = ["JACM"]
+
+[[journals]]
+abbr = "Proc. IEEE"
+full_name = "Proceedings of the IEEE"
+area = "交叉/综合/新兴"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/pieee/"
+openalex_source_id = "https://openalex.org/S68686220"
+issn_l = "0018-9219"
+aliases = ["Proceedings of IEEE"]
+
+[[journals]]
+abbr = "SCIS"
+full_name = "Science China Information Sciences"
+area = "交叉/综合/新兴"
+tier = "A"
+dblp_url = "http://dblp.uni-trier.de/db/journals/chinaf/"
+openalex_source_id = "https://openalex.org/S4210218743"
+issn_l = "1674-733X"
+aliases = ["SCIS"]

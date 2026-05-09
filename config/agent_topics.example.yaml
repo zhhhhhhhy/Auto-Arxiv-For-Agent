@@ -1,0 +1,400 @@
+rate_limit_seconds: 3.0
+page_size: 50
+index_path: data/index
+paper_store_path: data
+export_path: data/exports
+download_pdfs: true
+llm_review_enabled: false
+llm_review_max_chars: 30000
+user_agent: "autoResearchAgent/0.1 (mailto:your_email@example.com)"
+
+topics:
+  - name: llm_agents
+    storage_dir: llm_agents
+    priority: 100
+    categories: [cs.AI, cs.CL, cs.LG]
+    keywords:
+      - LLM agent
+      - large language model agent
+      - language agent
+      - autonomous agent
+      - AI agent
+      - agentic
+      - generalist agent
+      - general purpose agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: tool_use_agents
+    storage_dir: tool_use_agents
+    priority: 90
+    categories: [cs.AI, cs.CL, cs.LG]
+    keywords:
+      - tool use
+      - tool using agent
+      - function calling
+      - API agent
+      - tool augmented
+      - environment interaction
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: planning_reasoning_agents
+    storage_dir: planning_reasoning_agents
+    priority: 85
+    categories: [cs.AI, cs.CL, cs.LG]
+    keywords:
+      - planning agent
+      - reasoning agent
+      - task decomposition
+      - self reflection agent
+      - agent planning
+      - multi step reasoning
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: rag_memory_agents
+    storage_dir: rag_memory_agents
+    priority: 80
+    categories: [cs.AI, cs.CL, cs.IR]
+    keywords:
+      - retrieval augmented agent
+      - RAG agent
+      - memory agent
+      - long term memory
+      - knowledge augmented agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: multi_agent_systems
+    storage_dir: multi_agent_systems
+    priority: 75
+    categories: [cs.MA, cs.AI, cs.LG]
+    keywords:
+      - multi-agent
+      - multi agent
+      - agent collaboration
+      - agent communication
+      - cooperative agents
+      - multi-agent system
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: web_agents
+    storage_dir: web_agents
+    priority: 70
+    categories: [cs.AI, cs.CL, cs.HC]
+    keywords:
+      - web agent
+      - browser agent
+      - web navigation agent
+      - web browsing agent
+      - internet agent
+      - webpage agent
+      - online task agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: workflow_orchestration_agents
+    storage_dir: workflow_orchestration_agents
+    priority: 88
+    categories: [cs.AI, cs.CL, cs.SE, cs.LG]
+    keywords:
+      - agentic workflow
+      - agent workflow
+      - agent orchestration
+      - multi-agent workflow
+      - compound AI system
+      - agent framework
+      - agent architecture
+      - agent lifecycle
+      - workflow automation agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: agentic_rl_agents
+    storage_dir: agentic_rl_agents
+    priority: 86
+    categories: [cs.LG, cs.AI, cs.CL, stat.ML]
+    keywords:
+      - agentic reinforcement learning
+      - reinforcement learning agent
+      - RL agent
+      - agent training
+      - policy optimization agent
+      - reward model agent
+      - trajectory optimization agent
+      - self-play agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: self_evolving_agents
+    storage_dir: self_evolving_agents
+    priority: 84
+    categories: [cs.AI, cs.LG, cs.CL]
+    keywords:
+      - self-evolving agent
+      - self evolving agent
+      - self-improving agent
+      - agent self-improvement
+      - lifelong agent
+      - continual learning agent
+      - experience learning agent
+      - adaptive agentic system
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: multimodal_agents
+    storage_dir: multimodal_agents
+    priority: 82
+    categories: [cs.CV, cs.AI, cs.CL, cs.MM]
+    keywords:
+      - multimodal agent
+      - vision language agent
+      - visual agent
+      - video agent
+      - audio visual agent
+      - VLM agent
+      - LVLM agent
+      - agentic video
+      - multimodal tool use
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: gui_computer_control_agents
+    storage_dir: gui_computer_control_agents
+    priority: 78
+    categories: [cs.HC, cs.AI, cs.CL, cs.CV]
+    keywords:
+      - computer use agent
+      - GUI agent
+      - UI agent
+      - desktop agent
+      - mobile UI agent
+      - screen agent
+      - visual UI agent
+      - computer control agent
+      - operating system agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: agent_protocol_infrastructure
+    storage_dir: agent_protocol_infrastructure
+    priority: 76
+    categories: [cs.AI, cs.SE, cs.DC, cs.CR, cs.CL]
+    keywords:
+      - Model Context Protocol
+      - MCP agent
+      - agent protocol
+      - agent communication protocol
+      - agent interoperability
+      - agent infrastructure
+      - agent runtime
+      - agent middleware
+      - agent lifecycle toolkit
+      - agent-to-agent protocol
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: agent_security_privacy
+    storage_dir: agent_security_privacy
+    priority: 74
+    categories: [cs.CR, cs.AI, cs.CL, cs.SE]
+    keywords:
+      - agent security
+      - agent privacy
+      - prompt injection agent
+      - tool injection
+      - function hijacking
+      - permission control agent
+      - sandboxed agent
+      - zero trust agent
+      - agent attack
+      - agent defense
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: scientific_discovery_agents
+    storage_dir: scientific_discovery_agents
+    priority: 64
+    categories: [cs.AI, cs.CL, cs.LG, cs.DL, physics.comp-ph, q-bio.QM, stat.ML]
+    keywords:
+      - scientific discovery agent
+      - research agent
+      - AI scientist
+      - autonomous scientist
+      - laboratory agent
+      - experiment planning agent
+      - hypothesis generation agent
+      - literature review agent
+      - scientific workflow agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: healthcare_medical_agents
+    storage_dir: healthcare_medical_agents
+    priority: 62
+    categories: [cs.AI, cs.CL, cs.CV, q-bio.QM, stat.ML]
+    keywords:
+      - medical agent
+      - healthcare agent
+      - clinical agent
+      - diagnosis agent
+      - medical diagnosis agent
+      - biomedical agent
+      - patient agent
+      - doctor agent
+      - medical workflow agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: education_tutoring_agents
+    storage_dir: education_tutoring_agents
+    priority: 58
+    categories: [cs.AI, cs.CL, cs.HC, cs.CY]
+    keywords:
+      - education agent
+      - educational AI agent
+      - tutoring agent
+      - teacher agent
+      - student agent
+      - pedagogical agent
+      - personalized tutor agent
+      - teaching assistant agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: finance_business_agents
+    storage_dir: finance_business_agents
+    priority: 56
+    categories: [cs.AI, cs.CL, q-fin.CP, q-fin.ST, econ.GN]
+    keywords:
+      - financial agent
+      - finance agent
+      - trading agent
+      - investment agent
+      - business agent
+      - market analysis agent
+      - stock agent
+      - portfolio agent
+      - financial workflow agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: social_simulation_agents
+    storage_dir: social_simulation_agents
+    priority: 54
+    categories: [cs.AI, cs.MA, cs.CL, cs.CY]
+    keywords:
+      - social agent
+      - generative agent
+      - agent society
+      - agent simulation
+      - social simulation
+      - human agent interaction
+      - role-playing agent
+      - persona agent
+      - virtual agent society
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: personal_assistant_agents
+    storage_dir: personal_assistant_agents
+    priority: 52
+    categories: [cs.AI, cs.CL, cs.HC]
+    keywords:
+      - personal assistant agent
+      - personalized agent
+      - personal agent
+      - task assistant agent
+      - digital assistant agent
+      - calendar agent
+      - email agent
+      - personal productivity agent
+      - proactive assistant agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: software_engineering_agents
+    storage_dir: software_engineering_agents
+    priority: 65
+    categories: [cs.SE, cs.AI, cs.CL]
+    keywords:
+      - software engineering agent
+      - coding agent
+      - program repair agent
+      - code agent
+      - repository agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: embodied_robot_agents
+    storage_dir: embodied_robot_agents
+    priority: 60
+    categories: [cs.RO, cs.AI, cs.CV]
+    keywords:
+      - embodied agent
+      - robot agent
+      - vision language action
+      - VLA agent
+      - interactive embodied
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
+
+  - name: evaluation_safety_agents
+    storage_dir: evaluation_safety_agents
+    priority: 55
+    categories: [cs.AI, cs.CL, cs.CR]
+    keywords:
+      - agent evaluation
+      - agent benchmark
+      - agent safety
+      - agent alignment
+      - agent reliability
+      - jailbreak agent
+    exclude_keywords: [chemical agent, biological agent, insurance agent]
+    sort_by: lastUpdatedDate
+    sort_order: descending
+    max_results: 200
